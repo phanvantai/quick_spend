@@ -64,6 +64,14 @@ struct BankAlertSettingsView: View {
                 }
             }
 
+            Section {
+                NavigationLink {
+                    BankAlertActivityView(store: store)
+                } label: {
+                    Label(t("bank_alert.activity.title"), systemImage: "clock.arrow.circlepath")
+                }
+            }
+
             categorizationSection
 
             Section {

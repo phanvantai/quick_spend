@@ -216,6 +216,14 @@ struct BankAlertImportFlowTests {
         #expect(inbox.items.isEmpty)
     }
 
+    @Test("No text at all (the Alert Text box is empty) is reported, not ignored as an unrecognised alert")
+    func emptyInput() async throws {
+        #expect(try await importAlert("") == .emptyInput)
+        #expect(try await importAlert("  \n ") == .emptyInput)
+        #expect(try storedTransactions().isEmpty)
+        #expect(inbox.items.isEmpty)
+    }
+
     @Test("Text that is not a balance alert saves nothing")
     func unrecognisedSavesNothing() async throws {
         #expect(try await importAlert("Ma OTP cua Quy khach la 123456.") == .unrecognized)
@@ -390,6 +398,9 @@ struct BankAlertImportFlowTests {
         #expect(BankAlertSummary.dialog(for: .duplicate, config: config).isEmpty)
         #expect(BankAlertSummary.dialog(for: .unrecognized, config: config).isEmpty)
         #expect(BankAlertSummary.dialog(for: .disabled, config: config).isEmpty)
+        let emptyText = BankAlertSummary.dialog(for: .emptyInput, config: config)
+        #expect(!emptyText.isEmpty)
+        #expect(emptyText != "bank_alert.empty_text")
         #expect(!BankAlertSummary.dialog(for: .unsupportedCurrency, config: config).isEmpty)
 
         let saved = Transaction(id: "t", amount: 25_000, note: "Tran Thi B (TPBANK)", categoryId: "other_expense")

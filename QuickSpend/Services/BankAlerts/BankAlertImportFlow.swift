@@ -14,6 +14,8 @@ enum BankAlertImportResult: Equatable {
     case unsupportedCurrency
     /// The user paused bank alerts in Settings.
     case disabled
+    /// The action got no text at all: the Alert Text box in the shortcut is empty.
+    case emptyInput
 }
 
 /// What the import needs from the user's settings, passed in so tests don't
@@ -76,6 +78,7 @@ enum BankAlertImportFlow {
         now: Date = .now
     ) async throws -> BankAlertImportResult {
         guard settings.isEnabled else { return .disabled }
+        guard !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return .emptyInput }
         guard let alert = BankAlertParser.parse(text, bankHint: bankHint, templates: settings.templates, now: now) else { return .unrecognized }
         guard settings.currency.uppercased() == "VND" else { return .unsupportedCurrency }
 

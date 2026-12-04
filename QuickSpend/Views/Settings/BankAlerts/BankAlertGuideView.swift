@@ -73,6 +73,7 @@ struct BankAlertGuideView: View {
                     }
                 }
 
+                callout(icon: "exclamationmark.triangle.fill", color: AppTheme.expenseColor, text: t("bank_alert.guide.field_warning"))
                 callout(icon: "lightbulb.fill", color: AppTheme.accentOrange, text: t("bank_alert.guide.\(channel.rawValue).tip"))
                 callout(icon: "checkmark.seal.fill", color: AppTheme.incomeColor, text: t("bank_alert.guide.check"))
 

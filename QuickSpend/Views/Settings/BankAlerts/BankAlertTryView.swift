@@ -7,6 +7,8 @@ struct BankAlertTryView: View {
     @Environment(AppConfigViewModel.self) private var appConfig
 
     let store: BankAlertStore
+    /// Pre-filled and read on open, e.g. from "Recent activity".
+    var initialText = ""
 
     @State private var text = ""
     @State private var result: BankAlert?
@@ -74,6 +76,12 @@ struct BankAlertTryView: View {
         }
         .navigationTitle(t("bank_alert.try.title"))
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear {
+            if !initialText.isEmpty, !didTry {
+                text = initialText
+                read()
+            }
+        }
     }
 
     // MARK: - Result
