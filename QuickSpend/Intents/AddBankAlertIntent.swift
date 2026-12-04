@@ -52,13 +52,19 @@ struct AddBankAlertIntent: AppIntent {
             language: config.language
         )
 
+        let text = alertText ?? ""
         let result = try await BankAlertImportFlow.importAlert(
-            text: alertText ?? "",
+            text: text,
             bankHint: bank?.bank,
             settings: .current(wallets: wallets),
             in: context,
             inbox: .shared,
             categorizer: categorizer
+        )
+        BankAlertActivityLog.shared.record(
+            text: text,
+            outcome: BankAlertActivityLog.outcome(for: result),
+            bankHinted: bank != nil
         )
         return .result(dialog: IntentDialog(stringLiteral: BankAlertSummary.dialog(for: result, config: config)))
     }
@@ -93,6 +99,8 @@ enum BankAlertSummary {
             return L10n.tr(key, config.language, config.formatCurrency(item.amount), item.note)
         case .unsupportedCurrency:
             return L10n.tr("bank_alert.unsupported_currency", config.language)
+        case .emptyInput:
+            return L10n.tr("bank_alert.empty_text", config.language)
         case .duplicate, .unrecognized, .disabled:
             return ""
         }

@@ -237,6 +237,456 @@
         }
       }
     },
+    "bank_alert.activity.clear" : {
+      "comment" : "Clear the recent activity.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消去"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.clear_confirm" : {
+      "comment" : "Confirmation before clearing recent activity.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear recent activity?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Borrar la actividad reciente?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近のアクティビティを消去しますか？"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá hoạt động gần đây?"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.empty" : {
+      "comment" : "Empty recent activity list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing received yet"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no se ha recibido nada"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだ何も届いていません"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa nhận được tin nào"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.empty_hint" : {
+      "comment" : "Hint under the empty recent activity list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each time the automation runs, it shows up here. If you've set it up and a transaction leaves nothing here, the automation isn't firing: check the banking app is chosen in the trigger and that Automation is on."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cada vez que se ejecuta la automatización aparece aquí. Si ya la configuraste y una transacción no deja nada, la automatización no se está activando: comprueba que la app del banco esté elegida en el activador y que Automatización esté activada."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オートメーションが実行されるたびにここに表示されます。設定済みで取引があるのに何も表示されない場合は、オートメーションが動いていません。トリガーで銀行アプリを選んでいるか、オートメーションがオンか確認してください。"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi lần automation chạy sẽ hiện ở đây. Nếu đã cài mà có giao dịch nhưng ở đây vẫn trống, nghĩa là automation chưa chạy: kiểm tra đã chọn đúng app ngân hàng trong trigger và công tắc Tự động hóa đang bật."
+          }
+        }
+      }
+    },
+    "bank_alert.activity.empty_text_hint" : {
+      "comment" : "Explains an empty run.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Alert Text box was empty. In the shortcut, put the Notification variable (Body) in the big Alert Text box, not in Bank."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El cuadro Texto del aviso estaba vacío. En el atajo, pon la variable Notificación (Cuerpo) en el cuadro grande Texto del aviso, no en Banco."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通知のテキスト欄が空でした。ショートカットで、通知変数（本文）を大きな「通知のテキスト」欄に入れてください（銀行欄ではありません）。"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ô Nội dung tin đang trống. Trong phím tắt, đặt biến Thông báo (Nội dung) vào ô lớn Nội dung tin, không phải ô Ngân hàng."
+          }
+        }
+      }
+    },
+    "bank_alert.activity.footer" : {
+      "comment" : "Footer of the recent activity list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kept on this device only: the last 20 runs, with long numbers (like account numbers) hidden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo se guarda en este dispositivo: las últimas 20 ejecuciones, con los números largos (como cuentas) ocultos."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この端末にのみ保存：直近20回分。口座番号のような長い数字は隠されます。"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉ lưu trên máy: 20 lần gần nhất, các dãy số dài (như số tài khoản) đã được che."
+          }
+        }
+      }
+    },
+    "bank_alert.activity.outcome.disabled" : {
+      "comment" : "Outcome label.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped: bank alerts are paused"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Omitido: avisos en pausa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキップ：一時停止中"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bỏ qua: tính năng đang tạm dừng"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.outcome.duplicate" : {
+      "comment" : "Outcome label.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already recorded"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya registrado"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "記録済みと重複"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trùng, đã ghi trước đó"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.outcome.empty" : {
+      "comment" : "Outcome label.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No text received"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se recibió texto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキストが届きませんでした"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không nhận được nội dung"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.outcome.queued" : {
+      "comment" : "Outcome label.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting in To review"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por revisar"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認待ち"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chờ duyệt"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.outcome.saved" : {
+      "comment" : "Outcome label.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recorded"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registrado"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "記録済み"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã ghi"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.outcome.unrecognized" : {
+      "comment" : "Outcome label.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not recognised as a balance alert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se reconoce como aviso de saldo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "残高通知として認識できません"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không đọc được là tin biến động số dư"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.outcome.unsupportedCurrency" : {
+      "comment" : "Outcome label.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped: app currency isn't VND"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Omitido: la moneda de la app no es VND"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキップ：アプリの通貨がVNDではありません"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bỏ qua: tiền tệ của app không phải VND"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.title" : {
+      "comment" : "Title of the recent activity list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent activity"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actividad reciente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近のアクティビティ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoạt động gần đây"
+          }
+        }
+      }
+    },
+    "bank_alert.activity.try_this" : {
+      "comment" : "Link to try reading a logged text.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try reading this text"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Probar a leer este texto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この内容を読み取ってみる"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thử đọc tin này"
+          }
+        }
+      }
+    },
     "bank_alert.banner.subtitle" : {
       "comment" : "Home banner subtitle.",
       "extractionState" : "manual",
@@ -837,6 +1287,36 @@
         }
       }
     },
+    "bank_alert.empty_text" : {
+      "comment" : "Shown by the action when it received no text.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The action got no text. In the shortcut, put the Notification variable (Body) in the Alert Text box."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La acción no recibió texto. En el atajo, pon la variable Notificación (Cuerpo) en el cuadro Texto del aviso."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクションにテキストが渡されませんでした。ショートカットの「通知のテキスト」欄に通知変数（本文）を入れてください。"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thao tác không nhận được nội dung tin. Trong phím tắt, hãy đặt biến Thông báo (Nội dung) vào ô Nội dung tin."
+          }
+        }
+      }
+    },
     "bank_alert.guide.all_settings" : {
       "comment" : "Link from the setup guide to all bank alert settings.",
       "extractionState" : "manual",
@@ -1283,6 +1763,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bấm **<** để lưu. Phím tắt sẽ chạy mỗi khi app Mail nhận email từ địa chỉ đó."
+          }
+        }
+      }
+    },
+    "bank_alert.guide.field_warning" : {
+      "comment" : "Warning in the setup guide about the field to put the variable in.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Put the variable in the big **Alert Text** box at the top, **not** in **Bank** (that one only picks Vietcombank). If nothing gets recorded, open **Recent activity** in Settings to see what arrived."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pon la variable en el cuadro grande **Texto del aviso** de arriba, **no** en **Banco** (ese solo sirve para elegir Vietcombank). Si no se registra nada, abre **Actividad reciente** en Ajustes para ver qué llegó."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変数は上にある大きな**通知のテキスト**欄に入れてください。**銀行**欄ではありません（そこはVietcombankを選ぶだけです）。何も記録されない場合は、設定の**最近のアクティビティ**で届いた内容を確認できます。"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt biến vào **ô lớn Nội dung tin** ở trên cùng, **không phải** ô **Ngân hàng** (ô đó chỉ để chọn Vietcombank). Nếu không thấy ghi gì, mở **Hoạt động gần đây** trong Settings để xem tin nào đã đến."
           }
         }
       }
